@@ -26,7 +26,7 @@ def calc_macros(poids):
     glucides = int((cible - proteines * 4 - lipides * 9) / 4)
     return int(cible), proteines, lipides, glucides
 
-BASE_GIF = "https://cdn.jsdelivr.net/gh/varad615/flexdb@main"
+BASE_GIF = BASE_GIF = "https://cdn.jsdelivr.net/gh/JahelCuadrado/ExerciseGymGifsDB@v1.1.0"
 
 PROG_PHASE1_A = [
     ("Squat au poids du corps", "3", "15", "PDC", "Descente controlee 2s, cuisses paralleles minimum.", "Jambes", f"{BASE_GIF}/legs/bodyweight-squat.gif"),
